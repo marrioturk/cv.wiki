@@ -5,6 +5,6 @@
 
 To Delete the Wiki's "Home" page, do the following Steps:
 Rename "Home" to anything else. It seems that GitHub considers "Home" to be the default page and hence the "Delete" button disappears.
-Click on "Edit Page". Or Navigate to Edit Mode.
+Click on "Edit Page". Or Navigate to [Edit Mode](https://github.com/marrioturk/cv/wiki/New-card-designs).
 And now you can see the "Delete" button.
 Delete the page and you are Done.
